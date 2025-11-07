@@ -1,0 +1,15 @@
+name: zerotier to connect to AWS
+on:
+  workflow_dispatch:
+  push:
+    branches:
+     - main
+     - dev
+jobs:
+  zerotier:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install ZeroTier Client
+        run: |
+          curl -s https://install.zerotier.com | sudo bash
+        
